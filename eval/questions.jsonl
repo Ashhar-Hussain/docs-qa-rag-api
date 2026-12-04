@@ -1,0 +1,26 @@
+{"question": "How many images are in the held-out test set of the Forest Fire Dataset?", "answer": "380", "source": "Evaluation-Code.md"}
+{"question": "How many accuracy points does every wildfire model lose under distribution shift?", "answer": "24 accuracy points", "source": "Evaluation-Code.md"}
+{"question": "What accuracy do the six wildfire models reach on the Forest Fire Dataset?", "answer": "97.9", "source": "Evaluation-Code.md"}
+{"question": "How many images does The Wildfire Dataset used for external validation contain?", "answer": "2,699", "source": "Evaluation-Code.md"}
+{"question": "Which dataset are the small networks in the inference-configuration drift pilot trained on?", "answer": "handwritten-digits", "source": "Config-Drift-CPU-Pilot.md"}
+{"question": "How many ReLU units does the hidden layer of the drift-pilot networks have?", "answer": "64 ReLU", "source": "Config-Drift-CPU-Pilot.md"}
+{"question": "Which weight precision causes real, significant losses in the drift pilot?", "answer": "4-bit", "source": "Config-Drift-CPU-Pilot.md"}
+{"question": "Which public benchmark does the time-series out-of-distribution pilot use?", "answer": "ETTh1", "source": "TS-OOD-Pilot.md"}
+{"question": "What lookback window does the time-series pilot forecast from?", "answer": "96 h", "source": "TS-OOD-Pilot.md"}
+{"question": "Which TensorFlow version do the TinyMWAMNet notebooks use?", "answer": "2.21", "source": "TinyMWAMNet.md"}
+{"question": "Which vertical federated unlearning method does the stress test reproduce?", "answer": "REMISVFU", "source": "VFU-StressTest.md"}
+{"question": "How many bootstrap resamples are used for comparisons in the bank marketing project?", "answer": "2,000", "source": "bank-marketing-decision-ml.md"}
+{"question": "Which library tunes the models in the bank marketing project?", "answer": "Optuna", "source": "bank-marketing-decision-ml.md"}
+{"question": "How many availability points does the Q-learning divergence controller lose under heavier rain?", "answer": "35.2", "source": "fsoc-divergence-rl-demo.md"}
+{"question": "On which GPU were the diffusion notebooks executed?", "answer": "T4", "source": "genai-diffusion-lab.md"}
+{"question": "How many rows do bronze and silver hold after re-running the 2024 GH Archive batch?", "answer": "1,870,675", "source": "gharchive-spark-lakehouse.md"}
+{"question": "How long does the gold query take on DuckDB?", "answer": "0.05 s", "source": "gharchive-spark-lakehouse.md"}
+{"question": "What task period is designed from the in-distribution timing profile?", "answer": "4.921 ms", "source": "inference-timing-pilot.md"}
+{"question": "What is the BM25 retrieval latency per query in the RAG ablation?", "answer": "3.9 ms", "source": "rag-retrieval-ablation.md"}
+{"question": "Which model generates the answers in the RAG ablation?", "answer": "Qwen2.5-0.5B-Instruct", "source": "rag-retrieval-ablation.md"}
+{"question": "Which public dataset does the retail analytics project analyse?", "answer": "Online Retail II", "source": "retail-analytics-sql.md"}
+{"question": "How many Urdu tokens per English token does the Qwen3.5 tokenizer need?", "answer": "1.99", "source": "urdu-cultural-bias-small-llms.md"}
+{"question": "How many bootstrap resamples give the confidence intervals in the Urdu cultural bias study?", "answer": "5,000", "source": "urdu-cultural-bias-small-llms.md"}
+{"question": "What share of the models' errors are literal readings in the Urdu pragmatics pilot?", "answer": "85–88%", "source": "urdu-pragmatics-pilot.md"}
+{"question": "Which pragmatic phenomenon is the hardest for the models in Urdu?", "answer": "Implicature", "source": "urdu-pragmatics-pilot.md"}
+{"question": "For which university's master's proposal was the visual security pilot made?", "answer": "Chongqing University", "source": "visual-security-pilot.md"}

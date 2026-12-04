@@ -1,0 +1,55 @@
+{
+  "questions": 26,
+  "documents": 16,
+  "chunks": 153,
+  "k": 5,
+  "dense_model": "BAAI/bge-small-en-v1.5",
+  "sparse_model": "Qdrant/bm25",
+  "results": {
+    "dense": {
+      "hit@1": 0.5769230769230769,
+      "hit@3": 0.7692307692307693,
+      "hit@5": 0.8846153846153846,
+      "mrr@5": 0.6935897435897437,
+      "mrr_ci95": [
+        0.5493589743589744,
+        0.8365384615384616
+      ],
+      "median_ms": 15.294463500026723,
+      "misses": [
+        "How many ReLU units does the hidden layer of the drift-pilot networks have?",
+        "Which library tunes the models in the bank marketing project?",
+        "How many bootstrap resamples give the confidence intervals in the Urdu cultural bias study?"
+      ]
+    },
+    "sparse": {
+      "hit@1": 0.6538461538461539,
+      "hit@3": 0.8461538461538461,
+      "hit@5": 0.9230769230769231,
+      "mrr@5": 0.7544871794871795,
+      "mrr_ci95": [
+        0.607051282051282,
+        0.8846153846153846
+      ],
+      "median_ms": 1.7029010000442213,
+      "misses": [
+        "What lookback window does the time-series pilot forecast from?",
+        "Which library tunes the models in the bank marketing project?"
+      ]
+    },
+    "hybrid": {
+      "hit@1": 0.5769230769230769,
+      "hit@3": 0.8461538461538461,
+      "hit@5": 0.9615384615384616,
+      "mrr@5": 0.7384615384615384,
+      "mrr_ci95": [
+        0.6115384615384616,
+        0.8557692307692307
+      ],
+      "median_ms": 17.563983500053837,
+      "misses": [
+        "Which library tunes the models in the bank marketing project?"
+      ]
+    }
+  }
+}

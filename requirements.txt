@@ -1,0 +1,11 @@
+fastapi==0.165.1
+uvicorn[standard]==0.55.0
+pydantic-settings
+python-multipart
+langchain-core==1.9.0
+langchain-text-splitters==1.2.0
+langchain-qdrant==1.2.0
+langchain-openai==1.8.6
+qdrant-client==1.15.1
+fastembed==0.9.1
+pypdf==7.2.0
