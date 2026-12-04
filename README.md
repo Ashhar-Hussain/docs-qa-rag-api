@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/Ashhar-Hussain/docs-qa-rag-api/actions/workflows/ci.yml/badge.svg)](https://github.com/Ashhar-Hussain/docs-qa-rag-api/actions/workflows/ci.yml)
 
+![How it works: upload, embed, retrieve, answer with numbered sources](assets/cover.png)
+
 A small, production-style **retrieval-augmented generation (RAG)** service. Upload documents
 (PDF, Markdown or text), ask a question, and get a short answer with **numbered sources**.
 It runs with one command in Docker, works with **any OpenAI-compatible LLM** (OpenAI, Groq, or a
